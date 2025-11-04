@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Mahasiswa Berprestasi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      margin: 40px;
+    }
+    h1 {
+      text-align: center;
+      color: #2b3a67;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    caption {
+      caption-side: top;
+      font-weight: bold;
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #2b3a67;
+    }
+    thead {
+      background-color: #3b5998;
+      color: white;
+    }
+    tfoot {
+      background-color: #e0e0e0;
+      font-weight: bold;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f0f4ff;
+    }
+    tbody tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+    tbody tr:hover {
+      background-color: #dbe5ff;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Daftar Mahasiswa Berprestasi Universitas Nusantara 2025</h1>
+
+  <table border="1" cellspacing="0" cellpadding="8">
+    <caption>Data Mahasiswa Berprestasi</caption>
+    <thead>
+      <tr>
+        <th scope="col">No</th>
+        <th scope="col">Nama Mahasiswa</th>
+        <th scope="col">Program Studi</th>
+        <th scope="col">IPK</th>
+        <th scope="col">Prestasi</th>
+        <th scope="col">Tahun</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <th scope="row">1</th>
+        <td>Rizky Mahendra</td>
+        <td rowspan="2">Teknik Informatika</td>
+        <td>3.92</td>
+        <td>Juara 1 Lomba Cipta Aplikasi Mobile Nasional</td>
+        <td>2025</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td>Almira Salsabila</td>
+        <td>3.92</td>
+        <td>Peneliti Muda Terbaik bidang AI</td>
+        <td>2025</td>
+      </tr>
+      <tr>
+        <th scope="row">3</th>
+        <td>Davin Ramdhan</td>
+        <td>Sistem Informasi</td>
+        <td>3.81</td>
+        <td>Finalis Nasional Data Science Competition</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <th scope="row">4</th>
+        <td>Melati Putri</td>
+        <td>Manajemen</td>
+        <td>3.75</td>
+        <td>Delegasi Konferensi Mahasiswa ASEAN</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <th scope="row">5</th>
+        <td>Andhika Prasetyo</td>
+        <td>Teknik Elektro</td>
+        <td>3.68</td>
+        <td>Inovator Robot Line Follower</td>
+        <td>2023</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="6">Total Mahasiswa: 5</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
